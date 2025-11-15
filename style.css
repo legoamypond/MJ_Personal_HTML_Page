@@ -1,0 +1,57 @@
+body {
+  font-family:monospace;
+  font-size: 16px;
+  text-align: center;
+  background-image: url("cloudbackground.avif");
+  background-repeat: repeat;
+  cursor: url('starCursor.png') 16 16, auto;
+}
+
+h1{
+  font-size: 70px;
+}
+h2{
+  font-size: 40px;
+}
+
+p{
+  font-size: 50px;
+}
+
+  
+
+
+ul,table{
+  text-align: left;
+  line-height: 1.5;
+  max-width: 700px;
+}
+
+ul{
+  padding-left: 600px ;
+  font-size: 30px;
+}
+
+table{
+    background-color:#7197e8;
+    color:black;
+    width: 60%;
+    box-shadow: -5px 5px 3px rgb(173, 214, 230);
+}
+
+th, td{
+    border: 1px solid white;
+    
+}
+
+img.rabbit{
+  width: 300px;
+}
+
+img.cat{
+  box-shadow: -5px 5px 3px rgb(10, 12, 12);
+}
+
+img.cup, img.ice{
+  width:200px;
+}
